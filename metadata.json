@@ -1,0 +1,6 @@
+{
+  "name": "DineFlow Digital",
+  "description": "A minimal, high-utility digital dining platform featuring AI-powered pairing, real-time inventory, and a clean utility aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
